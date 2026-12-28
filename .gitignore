@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Données non redistribuées
+data/*.csv
