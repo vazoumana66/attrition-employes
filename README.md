@@ -16,6 +16,8 @@ Les heures de travail et la distance au domicile augmentent le risque de départ
 
 <img src="figures/odds_ratios.png" width="75%" alt="Odds ratios de la régression logistique">
 
+*Odds ratios pour une hausse d'un écart-type. Au-dessus de 1, le risque de départ augmente ; en dessous, il diminue. En gris, les effets les plus faibles.*
+
 ## Démarche
 
 1. Nettoyage des données brutes
