@@ -2,7 +2,7 @@
 
 Prédiction du départ d'un employé et analyse des facteurs de risque, sur 1 001 employés.
 
-[Rapport](rapport.pdf) · [Notebook](attrition_employes.ipynb)
+📄 [Rapport](rapport.pdf) · 📓 [Notebook](attrition_employes.ipynb)
 
 ## Résultats
 
@@ -49,4 +49,6 @@ Python · pandas · scikit-learn · statsmodels · matplotlib
 ## Auteur
 
 KANTE Vazoumana  
-Master Data Science & IA, Université Félix Houphouët-Boigny
+Master 1 Data Science & IA, Université Félix Houphouët-Boigny
+
+Données : fichier fourni dans le cadre du cours, non redistribué
